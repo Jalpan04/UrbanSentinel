@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+.ipynb_checkpoints/
+.vscode/
+.idea/
+data/
+tests/test_data/oscd.zip
+tests/test_data/real_life/
+weights/*.pth
+!weights/siamese_unet_oscd_final.pth
+archive.zip
+*.log
