@@ -48,4 +48,4 @@ Here is an example of the system in action:
 
 ## License
 
-MIT License
+This project is licensed under the Apache-2.0 License - see the [LICENSE](LICENSE) file for details.
