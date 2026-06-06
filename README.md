@@ -1,5 +1,7 @@
 # UrbanSentinel: AI-Powered Change Detection
 
+![GitHub top language](https://img.shields.io/github/languages/top/Jalpan04/UrbanSentinel) ![GitHub repo size](https://img.shields.io/github/repo-size/Jalpan04/UrbanSentinel) [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+
 **UrbanSentinel** is a deep learning-based system designed to detect urban changes from bi-temporal satellite imagery. It leverages a Siamese U-Net architecture to identify structural modifications (e.g., new buildings, roads) between two time points.
 
 ## Features
